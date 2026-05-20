@@ -209,5 +209,5 @@ Every pipeline iteration is logged to Databricks MLflow with:
 
 ## Author
 
-**Altaf Hussain** — MS AI, LUMS SBASSE  
+**Altaf Hussain** - MS AI, LUMS SBASSE  
 [GitHub](https://github.com/Altafbaigal997) · [LinkedIn](https://linkedin.com/in/altafhussain081)
