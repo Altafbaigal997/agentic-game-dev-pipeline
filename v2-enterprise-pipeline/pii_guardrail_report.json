@@ -1,0 +1,22 @@
+{
+  "report_title": "PA5 PII Guardrail Redaction Report",
+  "student_id": "24280081",
+  "pipeline": "PA5_DinoRunner_AgenticPipeline",
+  "thread_id": "pa5-dino-runner-24280081-v2",
+  "generated_at": "2026-05-21T04:03:44",
+  "total_redactions": 1,
+  "redaction_events": [
+    {
+      "iteration": 0,
+      "pii_type": "email",
+      "original": "altaf@***",
+      "redacted_to": "[REDACTED:EMAIL]",
+      "timestamp": "2026-05-21T03:44:34"
+    }
+  ],
+  "guardrail_summary": {
+    "email_redactions": 1,
+    "api_key_redactions": 0,
+    "password_redactions": 0
+  }
+}
